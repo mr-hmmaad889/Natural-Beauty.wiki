@@ -1,1 +1,526 @@
-Welcome to the Natural-Beauty wiki!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natural Beauty</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5866189238364925"
+     crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <section id="header">
+        <a href="#"><img src="Images/name logo.png" class="logo"></a>
+
+    <div>
+        <ul id="navbar">
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li id="lg-bag"><a href="cart.html"><i class="far fa-shopping-bag"></i></a></li>
+            <a href="#" id="close"><i class="far fa-times"></i></a>
+        </ul>
+    </div>
+    <div id="mobile">
+        <a href="cart.html"><i class="far fa-shopping-bag"></i></a>
+        <i id="bar" class="fas fa-outdent"></i>
+    </div>
+    </section>
+     
+    <section id="hero">
+        <h4>Trade-In-Offer</h4>
+        <h2>Super value deals</h2>
+        <h1> On all products</h1>
+        <p>Save more with coupons & up to 70% off! </p>
+        <button><a href="shop.html">Shop Now</a></button>
+    </section>
+
+    <section id="feature" class="section-p1">
+        <div class="fe-box">
+            <a href=""><i class="fa fa-truck"></i></a>
+            <h6>Delivery</h6>
+        </div>
+        <div class="fe-box">
+            <a href=""><i class="fa fa-mobile"></i></a>
+            <h6>Online Order</h6>
+        </div>
+        <div class="fe-box">
+            <a href=""><i class="fa fa-piggy-bank"></i></a>
+            <h6>Save Money</h6>
+        </div>
+        <div class="fe-box">
+            <a href=""><i class="fa fa-ad"></i></a>
+            <h6>Promotions</h6>
+        </div>
+        <div class="fe-box">
+            <a href=""><i class="fa fa-smile"></i></a>
+            <h6>Happy Sell</h6>
+        </div>
+        <div class="fe-box">
+            <a href=""><i class="fa fa-headset"></i></a>
+            <h6>Support</h6>
+        </div>
+    </section>
+
+    <section id="product1" class="section-p1">
+        <h2>Featured Products</h2>
+        <p>Winter New Products</p>
+        <div class="pro-container">
+            <div class="pro">
+                <img src="Images/Products/product 1.jpg">
+                <div class="des">
+                    <span>Natural Products</span>
+                    <h5>Usual Cream</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 500</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 2.jpg">
+                <div class="des">
+                    <span>Natural Products</span>
+                    <h5>Night Cream</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 2000</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 3.jpg">
+                <div class="des">
+                    <span>Natural Products</span>
+                    <h5>FaceWash</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 1500</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 4.jpg">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <h5>Vit. C Serum</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs 2000</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 5.jpg">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <h5>Face Glwoing Serum</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs 2500</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 6.webp">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <h5>Super Active Serum</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 3000</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 7.jpg">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <h5>Protective Skin Cream</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 1000</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div><div class="pro">
+                <img src="Images/Products/product 8.jpg">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <h5>Face Mask</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 250</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="banner" class="section-m1">
+        <h4>Repair Services</h4>
+        <h2>Up to <span>70% Off</span> - All Products</h2>
+        <button class="normal">Explore More</button>
+    </section>
+
+    <section id="product1" class="section-p1">
+        <h2>New Arrivals</h2>
+        <p>Summer Collection New Modern Design</p>
+        <div class="pro-container">
+            <div class="pro">
+                <img src="Images/Products/product 1.jpg">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <span>New Products</span>
+                    <h5>Usual Cream</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 600</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 2.jpg">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <span>New Products</span>
+                    <h5>Night Cream</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 1100</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 3.jpg">
+                <div class="des">
+                    <span>Naural Beauty</span>
+                    <h5>Vit. C Serum</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 2000</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 4.jpg">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <span>New Product</span>
+                    <h5>Ultra Skin Brightining Face Mask</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 700</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 5.jpg">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <span>New Product</span>
+                    <h5>Hand Cream</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 600</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 6.webp">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <h5>Hair Shining Gel</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 2500</h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div>
+            <div class="pro">
+                <img src="Images/Products/product 7.jpg">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <h5>Cartoon Astronaut T-shirts</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. </h4>
+                </div>
+                <a href="#"><i class="far
+                    l fa-shopping-cart cart"></i></a>
+            </div><div class="pro">
+                <img src="Images/Products/product 8.jpg">
+                <div class="des">
+                    <span>Natural Beauty</span>
+                    <h5>Hair Gel</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Rs. 2000</h4>
+                </div>
+                <a href="#"><i class="fal fa-shopping-cart cart"></i></a>
+            </div>
+        </div>
+    </section>
+
+<section id="sm-banner" class="section-p1">
+    <div class="banner-box">
+        <h4>Crazy Deals</h4>
+        <h2>Buy 1 get 1 free</h2>
+        <span>The best Products</span>
+        <button class="white">Learn More</button>
+    </div>
+    <div class="banner-box banner-box2">
+        <h4>Spring/Summer</h4>
+        <h2>Upcoming Season</h2>
+        <span></span>
+        <button class="white">Collection</button>
+    </div>
+
+</section>
+<section id="banner3">
+    <div class="banner-box">
+        <h2>Seasonal Sale</h2>
+        <h3>Winter Collection - 50% Off</h3>
+    </div>
+    <div class="banner-box banner-box2">
+        <h2>NEW COLLECTION</h2>
+        <h3>Spring / Summer 2025</h3>
+    </div>
+    <div class="banner-box banner-box3">
+        <h2>Face Cream</h2>
+        <h3>New Products</h3>
+    </div>         
+</section>
+
+<section id="newsletter" class="section-p1 section-m1">
+    <div class="newstext">
+        <h4>Sign Up For Newsletter</h4>
+        <p>Get E-mail updates about our latest shop and  <span>special offers.</span></p>
+    </div>
+    <div class="form">
+        <input type="text" placeholder="You'r email address">
+        <button class="normal">Sign Up</button>
+    </div>
+</section>
+
+<footer class="section-p1">
+    <div class="col">
+        <img class="logo" src="Images/name logo.png" alt="">
+        <h4><span>Contact</span></h4>
+        <p><strong>Address:</strong>sariki chowk at Bahawalpur,Pakistan</p>
+        <p><strong>Phone:</strong>(=92) 311 6000889</p>
+        <p><strong>Hours:</strong>10:00 - 18:00, Mon - Sat</p>
+        <div class="follow">
+            <h4><span>Follow Us</span></h4>
+            <div class="icon">
+                <a href="https://web.facebook.com/profile.php?id=100009660992727"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/mr.humad/"><i class="fab fa-instagram"></i></a>
+                <a href="https://github.com/mr-hmmaad889"><i class="fab fa-github"></i></a>
+                <a href="https://join.skype.com/invite/sc6J627X4cLQ"><i class="fab fa-skype"></i></a>
+                <a href="https://www.linkedin.com/in/hammad-mushtaq-5a9738239/"><i class="fab fa-linkedin"></i></a>
+                <a href="https://twitter.com/mr_hmmaad"><i class="fab fa-twitter-square"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+        <h4><span>About</span></h4>
+        <a href="#">About Us</a>
+        <a href="#">Delivery Information</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & conditions</a>
+        <a href="#">Contact Us</a>
+    </div>
+    <div class="col">
+        <h4><span>My Account</span></h4>
+        <a href="#">Sign In</a>
+        <a href="#">View Cart</a>
+        <a href="#">My Wishlist</a>
+        <a href="#">Track My Order</a>
+        <a href="#">Help</a>
+    </div>
+    <div class="col install">
+        <h4><span>Install App</span></h4>
+        <p>From App Store or Google Play</p>
+        <div class="row">
+            <img src="Images/Pay/google play resize.jpg">
+            <img src="Images/Pay/app store resize.jpg">
+        </div>
+        <p>Secured Payment Gateways</p>
+        <img src="Images/Pay/payment gateway resize.jpg">
+    </div>
+
+    <div class="copyright">
+        <p> <span>©</span> 2023, <span>~𝙼𝚛. 𝙷𝚞𝚖𝚊𝚍 ツ
+</span> - All Rights Reserved!</p>
+    </div>
+
+</footer>
+
+<section id="cookies">
+    <div class="cookie-container">
+        <div class="cookie-subcontainer">
+            <div class="cookies">
+                <p>This website use cookies to ensure you get the best experience on our website.
+                    <a href="">More Info.</a>
+                </p>
+                <button id="cookies-btn" class="normal">Accepted</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    setCookie = (cName, cValue, expDays) => {
+        let date = new Date();
+        date.setTime(date.getTime() + (expDays * 24 * 60 * 60 * 1000));
+        const expires = "expires=" + date.toUTCString();
+        document.cookie = cName + "=" +cValue + ";" + expires + "; path=/";
+    }
+
+    getCookie = (cName) => {
+        const name = cName + "=";
+        const cDecoded = decodeURIComponent(document.cookie);
+        const cArr = cDecoded.split("; ");
+        let value;
+        cArr.forEach(val => {
+            if(val.indexOf(name) === 0) value = val.substring(name.length);
+        })
+
+        return value;
+    }
+
+    document.querySelector("#cookies-btn").addEventListener("click", () => {
+        document.querySelector("#cookies").style.display = "none";
+        setCookie("cookie", true, 30);
+    })
+
+    cookieMessage = () => {
+        if(!getCookie("cookie"))
+        document.querySelector("#cookies").style.display = "block;"
+    }
+
+    window.addEventListener("load", cookieMessage);
+</script>
+
+<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+<div class="elfsight-app-c38e2b77-faf3-4aeb-ba66-467c594db10f"></div>
+
+<script>
+    const bar = document.getElementById('bar');
+    const close = document.getElementById('close');
+    const nav = document.getElementById('navbar');
+    
+    if (bar) {
+        bar.addEventListener('click', () => {
+            nav.classList.add('active');
+        })
+    }
+    
+    if (close) {
+        close.addEventListener('click', () => {
+            nav.classList.remove('active');
+        })
+    }
+    </script>
+
+</body>
+</html>
